@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "autofish",
+  "version": "${version}",
+  "name": "Auto Fish",
+  "description": "Auto fishing with randomised, human-like delays.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.autofish.AutoFishClient"] },
+  "mixins": ["autofish.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
